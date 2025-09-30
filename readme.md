@@ -13,7 +13,7 @@ This repository is designed for research and experimentation with both pre-train
 
 ## Features  
 
-- **Pre-training**: Train large language models from base LLMs.  
+- **Pre-training**: Train bidirectional large language models from base LLMs.  
 - **Generation Fine-tuning**: Adapt models for QA tasks.  
 - **NER**: Labeling for entity recognition.
 - **MCQs**: Support for multiple-choice question tasks.  
